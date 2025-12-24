@@ -26,7 +26,7 @@ const IntroNetflix = ({ onFinish }) => {
     <div className="fixed inset-0 bg-black flex items-center justify-center z-50">
       <video
         ref={videoRef}
-        src="./intro-netflix.mp4"
+        src="/intro-netflix.mp4"
         autoPlay
         muted
         className="w-full h-full object-cover"
