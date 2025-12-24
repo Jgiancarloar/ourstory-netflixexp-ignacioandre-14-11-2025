@@ -1,0 +1,139 @@
+import React from 'react'
+import { Dot, Play, Plus } from 'lucide-react'
+import logoNetflix from '../assets/logo-netflix.png'
+import logoTop10 from '../assets/logo-top10-netflix.png'
+
+const Hero = () => {
+  return (
+    <div className='overflow-hidden px-5 py-10 md:p-0 relative'>
+      <div
+        className="absolute inset-0 bg-center bg-cover blur-lg scale-155"
+        style={{ backgroundImage: "url('./portada.png')" }}
+      />
+
+      {/* Gradiente superior (20%) */}
+      <div
+        className="absolute top-0 left-0 right-0 h-[20%] 
+                   bg-linear-to-b from-[#141414] to-transparent z-10"
+      />
+
+      {/* Gradiente inferior (20%) */}
+      <div
+        className="absolute bottom-0 left-0 right-0 h-[20%] 
+                   bg-linear-to-t from-[#141414] to-transparent z-10"
+      />
+
+      <div className='border md:border-none border-neutral-500 overflow-hidden relative rounded-lg md:rounded-none z-10'>
+        <img
+          alt="Foto de portada"
+          className='h-[550px] md:h-[700px] lg:h-[800px] object-cover object-center w-full'
+          src="./portada.png"
+        />
+        <div
+          className='absolute flex flex-col h-full justify-between md:justify-normal p-3 md:p-10 lg:p-20 text-white top-0 
+          w-full md:w-3/5 lg:w-1/2 z-20'
+        >
+          <div className='flex gap-2 items-center justify-center md:justify-start md:mb-5 lg:mb-10 w-full'>
+            <img src='./netflix-logo-minimal.svg' alt="Logo netflix" className='h-6 object-cover' />
+            <p className='uppercase font-bold'>A netflix aniversary special</p>
+          </div>
+          <div className='flex flex-col gap-3 items-center md:items-start md:mb-5 lg:mb-10 w-full'>
+            <p className='font-black font-ds text-5xl md:text-6xl lg:text-7xl'>Jessica y David</p>
+            <div className='flex font-semibold items-center text-sm'>
+              <p>December 12, 2025</p>
+              <Dot />
+              <p>1 Season</p>
+              <Dot />
+              <p>Romance</p>
+            </div>
+            <p className='md:block hidden text-xs lg:text-base'>
+              Todo comenzó con un encuentro casual que desafió todas las probabilidades.
+              Él, David, metódico y soñador; Ella, Jessica, apasionada y espontánea.
+              Lo que parecía ser un capítulo rápido se convirtió en la serie más adictiva de sus vidas.
+
+              Desde el temido primer mensaje hasta los viajes inolvidables,
+              revive la historia de David y Jessica en esta crónica sincera de su primer año juntos.
+              Una comedia romántica con toques de drama, pero siempre con un final feliz.
+            </p>
+          </div>
+          <div className='flex flex-col gap-5'>
+            <div className='flex gap-2 items-center w-full'>
+              <img src={logoTop10} alt="Logo top 10" className='h-6 w-6 object-cover rounded-xs' />
+              <p className='capitalize fotn-semibol'>Top 1 de las parejas mas enamoradas</p>
+            </div>
+            <div className='flex gap-3 w-full lg:w-1/2'>
+              <button className='bg-white flex font-semibold gap-2 items-center justify-center px-3 py-2 rounded-sm text-black text-sm w-full'>
+                <Play fill='black' />
+                Reproducir
+              </button>
+              <button className='bg-[#434141] flex font-semibold gap-2 items-center justify-center px-3 py-2 rounded-sm text-sm w-full'>
+                <Plus />
+                Mi lista
+              </button>
+            </div>
+          </div>
+        </div>
+
+
+        {/* Gradiente superior (20%) */}
+        <div
+          className="absolute md:block hidden left-0 right-0 top-0 h-[30%] 
+                   bg-linear-to-b from-[#141414] to-transparent z-10"
+        />
+
+        {/* Gradiente inferior (20%) */}
+        <div
+          className="absolute md:block bottom-0 hidden left-0 right-0 h-[30%] 
+                   bg-linear-to-t from-[#141414] to-transparent z-10"
+        />
+      </div>
+    </div>
+  )
+}
+
+export default Hero
+
+ /* Desktop scrollbar estilo mobile */
+    .scrollbar-soft {
+        scrollbar-width: thin;
+        /* Firefox */
+        scrollbar-color: #ffffff55 transparent;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar {
+        height: 6px;
+        /* horizontal */
+    }
+
+    .scrollbar-soft::-webkit-scrollbar {
+        cursor: pointer;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar-thumb {
+        cursor: grab;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar-thumb:active {
+        cursor: grabbing;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar-thumb {
+        background-color: rgba(255, 255, 255, 0.35);
+        border-radius: 999px;
+    }
+
+    .scrollbar-soft::-webkit-scrollbar-thumb:hover {
+        background-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .scrollbar-hover::-webkit-scrollbar-thumb {
+        background-color: transparent;
+    }
+
+    .scrollbar-hover:hover::-webkit-scrollbar-thumb {
+        background-color: rgba(255, 255, 255, 0.4);
+    }

@@ -1,0 +1,56 @@
+{
+    "couple": {
+      "partnerOne": {
+        "name": "David"
+      },
+      "partnerTwo": {
+        "name": "Jessica"
+      }
+    },
+  
+    "hero": {
+      "title": "Our Story",
+      "subtitle": "A love story only we truly understand",
+      "description": "This is not just a memory collection. It’s a journey through moments, emotions, and memories that shaped who we are together.",
+      "backgroundImage": "/images/hero/cover.jpg"
+    },
+  
+    "sections": {
+      "justUs": {
+        "title": "Just Us",
+        "description": "Moments where the world disappeared and it was only us.",
+        "items": [
+          { "title": "Our First Photo", "date": "2011-04-12", "image": "just-us/01.webp" },
+          { "title": "Laughing Without Reason", "date": "2011-06-03", "image": "just-us/02.webp" },
+          { "title": "That Silent Look", "date": "2011-08-21", "image": "just-us/03.webp" },
+          { "title": "Late Night Talks", "date": "2012-01-14", "image": "just-us/04.webp" },
+          { "title": "Just Holding Hands", "date": "2012-03-09", "image": "just-us/05.webp" }
+        ]
+      },
+  
+      "magicMoments": {
+        "title": "Magic Moments",
+        "description": "Memories that felt unreal, like scenes from a movie.",
+        "items": [
+          { "title": "Our First Photo", "date": "2011-04-12", "image": "/justus1.png" },
+          { "title": "Laughing Without Reason", "date": "2011-06-03", "image": "/justus2" },
+          { "title": "That Silent Look", "date": "2011-08-21", "image": "/justus3.png" },
+          { "title": "Late Night Talks", "date": "2012-01-14", "image": "/justus4.png" },
+          { "title": "Just Holding Hands", "date": "2012-03-09", "image": "/justus5.png" }
+        ]
+      },
+  
+      "topMemories": {
+        "title": "Top Memories",
+        "description": "The moments that defined everything.",
+       "items": [
+          { "title": "Our First Photo", "date": "2011-04-12", "image": "/justus1.png" },
+          { "title": "Laughing Without Reason", "date": "2011-06-03", "image": "/justus2" },
+          { "title": "That Silent Look", "date": "2011-08-21", "image": "/justus3.png" },
+          { "title": "Late Night Talks", "date": "2012-01-14", "image": "/justus4.png" },
+          { "title": "Just Holding Hands", "date": "2012-03-09", "image": "/justus5.png" }
+        ]
+      }
+    }
+  }
+  
